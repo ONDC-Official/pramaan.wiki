@@ -1,5 +1,3 @@
-# Welcome to Pramaan Wiki
-
 ## 👋 Quick Start
 - [What is Pramaan?](./about/introduction.md)
 - [Getting Started Guide](./getting-started/quickstart.md)
