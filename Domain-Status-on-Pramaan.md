@@ -1,7 +1,3 @@
-# Roadmap of Domains on Pramaan: ONDC Integration Test Bench
-
-# Pramaan Domain Status
-
 ## Status Legend
 
 | Status | Symbol | Description |
