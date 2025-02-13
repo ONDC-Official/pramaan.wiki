@@ -1,5 +1,5 @@
 ## 👋 Quick Start
-- [What is Pramaan?](./about/introduction.md)
+- [What is Pramaan?][[What is Pramaan?]]
 - [Getting Started Guide](./getting-started/quickstart.md)
 - [First Time Setup](./getting-started/first-time-setup.md)
 
