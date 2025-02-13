@@ -1,6 +1,7 @@
 ## 👋 Quick Start
 - [[What is Pramaan?]]
 - [[How Pramaan Works?]]
+- [[Pre‐requisites to run Pramaan]]
 - [First Time Setup](./getting-started/first-time-setup.md)
 
 ## 📚 Popular Resources
