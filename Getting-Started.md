@@ -1,4 +1,4 @@
-## Getting Started
+
 
 Pramaan is designed to be intuitive and user-friendly. To begin your journey:
 
