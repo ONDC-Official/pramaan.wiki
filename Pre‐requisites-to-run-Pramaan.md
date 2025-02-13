@@ -3,7 +3,7 @@
 - Ensure you have subscribed to the registry for the environment for which you are carrying out the testing.  
 - Whitelist the following domain:  https://pramaan.ondc.org/beta/mock/*
 as API calls will be made from here.  
-- Build some or all flows before starting testing with Pramaan. You can view the list of all flows to be built [here](#).
+- Build some or all flows before starting testing with Pramaan. You can view the list of all flows to be built [here](https://ondc.org/pramaan/beta/preprod/gui/iframe/flowdescription).
 
 ## Points to Note
 
