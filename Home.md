@@ -1,6 +1,6 @@
 ## 👋 Quick Start
-- [What is Pramaan?][[What is Pramaan?]]
-- [Getting Started Guide](./getting-started/quickstart.md)
+- [[What is Pramaan?]]
+- [[How Pramaan Works?]]
 - [First Time Setup](./getting-started/first-time-setup.md)
 
 ## 📚 Popular Resources
