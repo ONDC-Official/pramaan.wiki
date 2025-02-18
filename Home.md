@@ -3,7 +3,7 @@
 - [[How Pramaan Works?]]
 - [[Pre‐requisites to run Pramaan]]
 - [[Getting Started]]
-- [[FAQs and Watch Videos]]
+- [[FAQs and Videos]]
 
 ## 📚 Popular Resources
 - [[Domain Status on Pramaan]]
