@@ -19,7 +19,7 @@
 - Ensure compliance
 
 ### 4. Certification
-- Complete mandatory flows
+- Complete [mandatory flows](https://ondc.org/pramaan/beta/preprod/gui/iframe/flowdescription/)
 - Pass all required tests
-- Verify Pramaan Integration Report (https://ondc.org/pramaan/beta/preprod/gui/iframe/integrationreport/) 
+- Verify [Pramaan Integration Report](https://ondc.org/pramaan/beta/preprod/gui/iframe/integrationreport/)
 - Ready for production
