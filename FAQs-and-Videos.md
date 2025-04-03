@@ -18,7 +18,6 @@
 - **🗓 When:** Every day, ⏰ 4:00 – 5:00 PM (IST)
 - **👥 Who Should Join:** All NPs using Pramaan for testing (Staging, Pre-Prod, or Production)
 - **🎯 Purpose:** Open support call to address issues, queries, or clarifications
-- **📅 Next Call:** **Friday, 4 April**
 
 ### 🔗 How to Join:
 - 📍 **Google Meet Link:** [[Join Here](https://meet.google.com/ntx-jbjg-ykj)]
