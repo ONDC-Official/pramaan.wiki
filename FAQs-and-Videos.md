@@ -17,7 +17,7 @@
 | Step | Question | Action |
 |------|----------|--------|
 | 1️⃣ | **I am in Pre-Prod, now what?** | Run **all mandatory Pramaan flows** using your Pre-Prod `subscriber_id`. <br> Ensure **all test cases are passed**. <br> If successful, the **"Submit to ONDC"** button will be enabled. |
-| 2️⃣ | **All tests are passed, but the button is still disabled—what now?** | Send an email to [`portal-support@ondc.org`](mailto:portal-support@ondc.org) with: <ul><li>Your **Pre-Prod `subscriber_id`**</li><li>A **screenshot** of your integration report</li><li>Link: [Integration Report](https://ondc.org/pramaan/beta/preprod/gui/iframe/integrationreport/)</li></ul> |
+| 2️⃣ | **All tests are passed, but the "Submit to ONDC" button is still disabled—what now?** | Send an email to [`portal-support@ondc.org`](mailto:portal-support@ondc.org) with: <ul><li>Your **Pre-Prod `subscriber_id`**</li><li>A **screenshot** of your integration report</li><li>Link: [Integration Report](https://ondc.org/pramaan/beta/preprod/gui/iframe/integrationreport/)</li></ul> |
 
 ---
 
