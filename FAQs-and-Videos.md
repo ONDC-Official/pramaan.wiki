@@ -1,6 +1,4 @@
 
-# 🧩 Pramaan – Integration & Go-Live Guide
-
 ---
 
 ## 🔑 Pramaan Mock Subscriber IDs
