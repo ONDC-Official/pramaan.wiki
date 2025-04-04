@@ -1,4 +1,3 @@
-# 🚀 Pramaan FAQ
 
 ## 🔑 Pramaan IDs
 
