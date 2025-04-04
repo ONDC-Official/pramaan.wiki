@@ -12,18 +12,17 @@
 
 ---
 
-## 📢 Pramaan Daily Support Call - Retail & Logistics
 
-### 🕒 Schedule:
-- **🗓 When:** Every day, ⏰ 4:00 – 5:00 PM (IST)
-- **👥 Who Should Join:** All NPs using Pramaan for testing (Staging, Pre-Prod, or Production)
-- **🎯 Purpose:** Open support call to address issues, queries, or clarifications
+## 📢 Pramaan Support Call Schedule
 
-### 🔗 How to Join:
-- 📍 **Google Meet Link:** [[Join Here](https://meet.google.com/ntx-jbjg-ykj)]
+| 🛠 Domain                | 🕒 Schedule             | 🔗 Join / Calendar Link |
+|--------------------------|-------------------------|--------------------------|
+| 🛍 **Retail & Logistics** | Daily, 4:00–5:00 PM IST | [Join Call](https://meet.google.com/ntx-jbjg-ykj)|
+| 🛺 **Mobility**           | Book a Slot       | [Mobility Calendar](https://calendar.app.google/sKav2Du1mWofYbfG7) |
+| 💸 **Financial Services** | Book a Slot       | [Financial Services Calendar](https://calendar.app.google/8fvADhXshu53tvQ38) |
 
+💡 *Jump in to discuss and resolve issues together with the Pramaan team and other NPs!*
 
-💡 *Jump in to discuss and resolve issues together!* 🚀
 
 ---
 
