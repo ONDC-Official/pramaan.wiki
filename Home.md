@@ -3,5 +3,5 @@
 - [[How Pramaan Works?]]
 - [[Pre‐requisites to run Pramaan]]
 - [[Get Started]]
-- [[FAQs and Videos]]
+- [[FAQs-Pramaan]]
 - [[Domain Status on Pramaan]]
