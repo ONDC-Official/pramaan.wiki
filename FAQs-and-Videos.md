@@ -1,54 +1,92 @@
+<details>
+<summary>⁉️ General FAQ</summary>
+<br>
+
+<details>
+<summary>How to raise an issue in Pramaan?</summary>
+<br>
+Thank you for reaching out!  
+Please submit your issue using the **"Request Support"** button on the right side, under **"Quick Help Guide."**  
+This ensures we collect all necessary details about the flow.
+</details>
+
+</details>
 
 ---
 
-## 🔑 Pramaan Mock Subscriber IDs
+<details>
+<summary>🛍️ Retail FAQ</summary>
+<br>
 
-| 🌐 Environment | 🏪 BPP ID | 🛒 BAP ID |
-|---------------|-----------|-----------|
-| 🔵 **Pre-Production** | `pramaan.ondc.org/beta/preprod/mock/seller` | `pramaan.ondc.org/beta/preprod/mock/buyer` |
-| 🟢 **Staging**        | `pramaan.ondc.org/beta/staging/mock/seller` | `pramaan.ondc.org/beta/staging/mock/buyer` |
+<details>
+<summary>I am integrating IGM 2.0, but the <code>core_version</code> in the payload shows 1.2. What should I do?</summary>
+<br>
 
----
+This is completely expected.  
+The `core_version` refers to the ONDC retail protocol core (currently 1.2), and **is not tied to the IGM version** (1.0 or 2.0).  
 
-## 🧭 Go-Live Checklist
+Even when you're using IGM 2.0, the payload will continue to use `core_version: 1.2` because it follows the standard transaction format.
 
-| Step | Question | Action |
-|------|----------|--------|
-| 1️⃣ | **I am in Pre-Prod, now what?** | Run **all mandatory Pramaan flows** using your Pre-Prod `subscriber_id`. <br> Ensure **all test cases are passed**. <br> If successful, the **"Submit to ONDC"** button will be enabled. |
-| 2️⃣ | **All tests are passed, but the "Submit to ONDC" button is still disabled—what now?** | Send an email to [`portal-support@ondc.org`](mailto:portal-support@ondc.org) with: <ul><li>Your **Pre-Prod `subscriber_id`**</li><li>A **screenshot** of your integration report</li><li>Link: [Integration Report](https://ondc.org/pramaan/beta/preprod/gui/iframe/integrationreport/)</li></ul> |
+🔗 [See discussion and explanation here](https://github.com/ONDC-Official/pramaan/discussions/233)
 
---- 
+</details>
 
-## ⁉️ General FAQ:
+<!-- Add more retail-specific questions here -->
 
-
-| Step | Question | Action |
-|------|----------|--------|
-| 0️⃣ | **How to raise an issue in Pramaan?** | Thank you for reaching out! Please submit your issue using the **"Request Support"** button on the right side, under **"Quick Help Guide."** This ensures we collect all necessary details about the flow. |
+</details>
 
 ---
 
-## 📞 Pramaan Support Call Schedule
+<details>
+<summary>🚚 Logistics FAQ</summary>
+<br>
 
-💡 *Join to troubleshoot or clarify your Pramaan integration with ONDC and fellow NPs.*
+<details>
+<summary>[Sample Question Placeholder]</summary>
+<br>
+Add your logistics-specific FAQs here.
+</details>
 
-| 🛠 Domain | 🕒 Schedule | 🔗 Join / Calendar Link |
-|----------|-------------|--------------------------|
-| 🛍 **Retail & Logistics** | Daily, 4:00–5:00 PM IST | [Join Call](https://meet.google.com/ntx-jbjg-ykj) |
-| 🛺 **Mobility** | Book a Slot | [Mobility Calendar](https://calendar.app.google/sKav2Du1mWofYbfG7) |
-| 💸 **Financial Services** | Book a Slot | [Financial Services Calendar](https://calendar.app.google/8fvADhXshu53tvQ38) |
-
----
-
-## 📄 Documentation & Learning Resources
-
-| 📘 Resource | 🔗 Link |
-|------------|--------|
-| 🛍 **Retail Seller Guide** | [Retail Seller Doc](https://docs.google.com/document/d/1XhxPQNYGk8H0ztGerAKeotMXCePWmi28XmzWjTX5uxQ/edit?tab=t.0#heading=h.yfep6dhmgb7u) |
-| 🛒 **Retail Buyer Guide** | [Retail Buyer Doc](https://docs.google.com/document/d/13Jc47CfDL3PZU7-_zm69kHnHurKqcsEy4x7-J9YoaUg/edit?tab=t.0#heading=h.yfep6dhmgb7u) |
-| 🎬 **General Reference Video** | [Watch Here](https://drive.google.com/file/d/1xgz3jKKIg1lM9i072XgZxVsnL7GS7DT1/view?usp=sharing) |
-| ✅ **Zero Touch Verification with Pramaan** | [Watch Here](https://drive.google.com/file/d/14HKwujDt0e1s0id6_Glv2VotgLWsqJgu/view?usp=sharing) |
+</details>
 
 ---
 
-💬 *Still have questions? Reach out via email or support calls – we’re here to help!* 🎉
+<details>
+<summary>✈️ Travel FAQ</summary>
+<br>
+
+<details>
+<summary>[Sample Question Placeholder]</summary>
+<br>
+Add your travel-specific FAQs here.
+</details>
+
+</details>
+
+---
+
+<details>
+<summary>🛺 Mobility FAQ</summary>
+<br>
+
+<details>
+<summary>[Sample Question Placeholder]</summary>
+<br>
+Add your mobility-specific FAQs here.
+</details>
+
+</details>
+
+---
+
+<details>
+<summary>💸 Financial Services FAQ</summary>
+<br>
+
+<details>
+<summary>[Sample Question Placeholder]</summary>
+<br>
+Add your finance-specific FAQs here.
+</details>
+
+</details>
