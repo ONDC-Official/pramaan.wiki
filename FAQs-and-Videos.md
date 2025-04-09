@@ -70,10 +70,29 @@ Add your travel-specific FAQs here.
 <br>
 
 <details>
-<summary>[Sample Question Placeholder]</summary>
+  <summary>Q: What to do if on_search is not received from Pramaan?</summary>
 <br>
-Add your mobility-specific FAQs here.
+  <p>A: Verify payloads, logs, network flow, BAP ID, Gateway URL, timestamp, version, city code, message.category, and retry the request.</p>
 </details>
+
+<details>
+  <summary>Q: If the Update endpoint is not available in the Swagger documentation, how is the Journey Updation process managed in Ride Hailing?</summary>
+<br>
+  <p>A: Journey updates are handled through actual data available post-journey, and the seller sends updates via unsolicited on_update.</p>
+</details>
+
+<details>
+  <summary>Q: How to handle merchant side cancellation?</summary>
+<br>
+  <p>A: Merchant-side cancellations are managed by invoking the cancellation API with a valid reason code from the seller.</p>
+</details>
+
+<details>
+  <summary>Q: How to handle or perform a technical cancellation?</summary>
+<br>
+  <p>A: Technical cancellations are triggered automatically by the system in case of failures or "ttl" expiry, based on predefined conditions.</p>
+</details>
+
 
 </details>
 
