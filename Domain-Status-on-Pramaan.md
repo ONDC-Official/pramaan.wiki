@@ -1,3 +1,6 @@
+ ✅  - LIVE <br>
+ 🚧 - BETA<br>
+📅 - Planned
 
 ### 🛍️ **Retail**
 
