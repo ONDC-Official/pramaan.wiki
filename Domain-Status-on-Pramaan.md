@@ -44,22 +44,34 @@
 
 ### 🚗 **Mobility**
 
-| Domain (Code)                                  | Version   | Status |
-|------------------------------------------------|-----------|--------|
-| Ride Hailing (ONDC:TRV10)                      | 2.0.1     | ✅     |
-| Ticket (Unreserved)/Intracity (ONDC:TRV11)     | 2.0.0     | ✅     |
-| Event Tickets / Experience (ONDC:TRV14)        | 2.0.0     | 📅     |
+| Domain (Code)                       | Version | Status |
+| ----------------------------------- | ------- | ------ |
+| Ride Hailing (ONDC:TRV10)          | 2.0.1   | ✅      |
+| URT - Metro (ONDC:TRV11)                 | 2.0.0   | ✅      |
+| URT - Intracity Bus (ONDC:TRV11)       | 2.0.1   | 🚧      |
+| RT - Airline (ONDC:TRV12)               | 2.0.0   | 🚧      |
+| RT - Intercity Bus (ONDC:TRV12)       | 2.0.0   | 🚧      |
+| Accommodation Booking (ONDC:TRV13) | 2.0.0   | 🚧      |
+| Entry Pass Booking (ONDC:TRV14)    | 2.0.0   |   📅   |
+
 
 ---
 
 ### 💳 **Financial Services**
 
-| Domain (Code)             | Version   | Status |
-|---------------------------|-----------|--------|
-| FASTag (ONDC:FIS11)       |2.0.0     | 📅     |
-| Credit (ONDC:FIS12)       | 2.0.0     | ✅     |
-| Insurance (ONDC:FIS13)    | 2.0.0     | ✅     |
-| Investments (ONDC:FIS14)  | 2.0.0     | ✅     |
+| Domain (Code)                     | Version | Status |
+| --------------------------------- | ------- | ------ |
+| Credit - Personal Loan (ONDC:FIS12)       | 2.0.0   | ✅      |
+| Credit - Personal Loan (ONDC:FIS12)       | 2.0.1   | ✅      |
+| Credit - Invoice Based Loans (ONDC:FIS12) | 2.1.0   | ✅      |
+| Credit - Purchase Finance (ONDC:FIS12)    | 2.2.0   | 🚧    |
+| Credit - Working Capital (ONDC:FIS12)     | 2.3.0   |🚧    |
+| Insurance - Health Insurance (ONDC:FIS13)    | 2.0.0   | ✅      |
+| Insurance - Motor Insurance (ONDC:FIS13)     | 2.0.0   | ✅      |
+| Insurance - Marine Insurance (ONDC:FIS13)    | 2.0.0   | ✅      |
+| Insurance - Life Insurance (ONDC:FIS13)      | 2.0.0   |  📅     |
+| Investments - Mutual Funds(ONDC:FIS14)         | 2.0.0   | 🚧    |
+
 
 ---
 
